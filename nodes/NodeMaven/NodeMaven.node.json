@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-nodemaven.nodeMaven",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development", "Marketing & Content"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/nodemaven/n8n-nodes-nodemaven#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/nodemaven/n8n-nodes-nodemaven#readme"
+			}
+		]
+	}
+}
